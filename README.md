@@ -6,7 +6,7 @@ To use the software, you must run the Server program first, which will listen fo
 
 My purpose for writing this software is to understand socket programming, how to handle concurrent connections using threads, and how to define custom communication protocols between two pieces of software.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/6po0Lxt0nOo)
 
 # Network Communication
 
